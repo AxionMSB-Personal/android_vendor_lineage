@@ -7,7 +7,7 @@ export C=/tmp/backupdir
 export SYSDEV="$(readlink -nf "$2")"
 export SYSFS="$3"
 export TMPDIR=/tmp
-export V=23
+export V=24
 
 export ADDOND_VERSION=3
 
@@ -51,7 +51,7 @@ if [ -L $P ]; then
 fi
 
 # If there is no build.prop file the partition is probably empty.
-if [ ! -r $$P/etc/build.prop ] && [ ! -r $S/build.prop ]; then
+if [ ! -r $P/etc/build.prop ] && [ ! -r $S/build.prop ]; then
   echo "Backup/restore is not possible. Partition is probably empty"
   return 1
 fi

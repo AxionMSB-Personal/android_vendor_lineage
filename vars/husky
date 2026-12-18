@@ -2,16 +2,16 @@
 
 # Updated semi-manually via pixel/update-any-var.sh
 
-readonly build_id="BP4A.260205.001"
+readonly build_id="CP3A.261005.005"
 
 # Updated automatically via pixel/update-device-vars.sh
 
-readonly build_number="14624666"
+readonly build_number="16271449"
 
-readonly image_url="https://dl.google.com/dl/android/aosp/husky-bp4a.260205.001-factory-61e86561.zip"
-readonly image_sha256="61e8656110a3799189d2124d8b85c79c6ed5bbc89a26543080b5055ac0db5213"
+readonly image_url="https://dl.google.com/dl/android/aosp/husky-cp3a.261005.005-factory-4b94ad0e.zip"
+readonly image_sha256="4b94ad0e6fb16300be9067e1c5e5cec123a56edefe330832b4bf05192e6ec7d8"
 
-readonly flash_url="https://flash.android.com/build/14624666?target=husky-user&signed"
+readonly flash_url="https://flash.android.com/build/16271449?target=husky-user&signed"
 
-readonly ota_url="https://dl.google.com/dl/android/aosp/husky-ota-bp4a.260205.001-ab7f2d54.zip"
-readonly ota_sha256="ab7f2d5402fcfb86b4351c8d606326299189cd91accf51087a58e4be3a5d0d50"
+readonly ota_url="https://dl.google.com/dl/android/aosp/husky-ota-cp3a.261005.005-56f1a586.zip"
+readonly ota_sha256="56f1a58664d5ef6d383fb4fb777ddcc7a415d7e4346909e2c4b234fe652009b0"

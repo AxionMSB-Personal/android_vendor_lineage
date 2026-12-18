@@ -2,16 +2,16 @@
 
 # Updated semi-manually via pixel/update-any-var.sh
 
-readonly build_id="BP4A.251205.006"
+readonly build_id="CP3A.261005.002.A1"
 
 # Updated automatically via pixel/update-device-vars.sh
 
-readonly build_number="14401865"
+readonly build_number="16269273"
 
-readonly image_url="https://dl.google.com/dl/android/aosp/bluejay-bp4a.251205.006-factory-203dc556.zip"
-readonly image_sha256="203dc5566d59a1851d89ca596ae197286cc14c68c99f171c713b04aa3faefa3a"
+readonly image_url="https://dl.google.com/dl/android/aosp/bluejay-cp3a.261005.002.a1-factory-79d88414.zip"
+readonly image_sha256="79d884141972c1596f807900182cd7320e030067830ed4bb0797ae045f01f6f7"
 
-readonly flash_url="https://flash.android.com/build/14401865?target=bluejay-user&signed"
+readonly flash_url="https://flash.android.com/build/16269273?target=bluejay-user&signed"
 
-readonly ota_url="https://dl.google.com/dl/android/aosp/bluejay-ota-bp4a.251205.006-7e97be73.zip"
-readonly ota_sha256="7e97be73537da783554c3e514bc8606cb4e5d09952d250cac128794de0b1aa47"
+readonly ota_url="https://dl.google.com/dl/android/aosp/bluejay-ota-cp3a.261005.002.a1-62e1a292.zip"
+readonly ota_sha256="62e1a2923a45234d99978abfb6679c4c44e3aa2a1ece3a6930bc3851747c1823"
